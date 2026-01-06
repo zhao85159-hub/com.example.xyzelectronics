@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">XYZ Electronics</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="desc_iphone">Display: 6.1-inch Super Retina XDR\nChip: A17 Pro chip\nStorage: 256GB\nCamera: 48MP Main\nBattery: 23 hours playback</string>
+
+    <string name="desc_laptop">Processor: Intel Core i7\nRAM: 16GB DDR5\nStorage: 1TB SSD\nGraphics: NVIDIA RTX 4050\nOS: Windows 11 Home</string>
+
+    <string name="desc_tv">Screen: 55 inches 4K UHD\nHDR: Active HDR\nPlatform: webOS 23\nAudio: AI Sound Pro\nConnect: HDMI 2.1</string>
+
+    <string name="desc_robot">Runtime: 90 mins\nBin: 0.5L\nNav: iAdapt 3.0\nFeature: Self-Emptying\nControl: Wi-Fi App</string>
+
+    <string name="desc_dishwasher">Capacity: 14 Place Settings\nEnergy: A+++\nNoise: 44 dB\nPrograms: 6 Cycles\nSize: 60x60x85cm</string>
+
+    <string name="desc_tablet">Screen: 10.9-inch Liquid Retina\nChip: M1\nStorage: 64GB\nUnlock: Touch ID\nAcc: Apple Pencil support</string>
+
+    <string name="desc_smartwatch">Size: 47mm\nPower: Solar Charging\nWater: 10 ATM\nSensors: Heart Rate, GPS\nLife: 18 days</string>
+
+    <string name="desc_headphones">Type: Wireless ANC\nBattery: 30 hours\nDriver: 30mm Dome\nFeature: Multi-point connect\nWeight: 250g</string>
+
+    <string name="desc_speaker">Power: 30W RMS\nProof: IP67 Water/Dust\nBattery: 12 hours\nConn: Bluetooth 5.1\nWeight: 550g</string>
+
+    <string name="desc_camera">Sensor: 24.2 MP CMOS\nVideo: 4K UHD 30p\nFocus: Dual Pixel AF II\nViewfinder: OLED EVF\nScreen: Vari-angle Touch</string>
+
+</resources>

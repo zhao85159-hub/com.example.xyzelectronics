@@ -1,0 +1,975 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:padding="20dp"
+        android:text="Product Inventory"
+        android:textColor="#000000"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/layout_product_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_iphone"
+                style="@style/ProductCardStyle">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/img1"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/iphone_300"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/title1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:text="Smartphone"
+                        android:textColor="#333333"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toEndOf="@id/img1"
+                        app:layout_constraintTop_toTopOf="@id/img1" />
+
+                    <TextView
+                        android:id="@+id/brand1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Iphone"
+                        android:textColor="#888888"
+                        android:textSize="14sp"
+                        app:layout_constraintStart_toStartOf="@id/title1"
+                        app:layout_constraintTop_toBottomOf="@id/title1" />
+
+                    <TextView
+                        android:id="@+id/price1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="$399.00"
+                        android:textColor="#2D60FF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="@id/title1"
+                        app:layout_constraintTop_toBottomOf="@id/brand1" />
+
+                    <TextView
+                        android:id="@+id/desc_iphone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_iphone"
+                        app:layout_constraintTop_toBottomOf="@+id/price1"
+                        app:layout_constraintStart_toStartOf="@+id/price1" />
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Stock: 300"
+                        android:textColor="#888888"
+                        android:textSize="12sp"
+                        app:layout_constraintBottom_toBottomOf="@id/price1"
+                        app:layout_constraintStart_toEndOf="@id/price1"
+                        app:layout_constraintTop_toTopOf="@id/price1" />
+
+                    <ImageButton
+                        android:id="@+id/edit_iphone"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@android:drawable/ic_menu_edit"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="#2D60FF" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_laptop"
+                style="@style/ProductCardStyle">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/img2"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/laptop_300"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/title2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:text="Laptop"
+                        android:textColor="#333333"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toEndOf="@id/img2"
+                        app:layout_constraintTop_toTopOf="@id/img2" />
+
+                    <TextView
+                        android:id="@+id/brand2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Lenovo"
+                        android:textColor="#888888"
+                        android:textSize="14sp"
+                        app:layout_constraintStart_toStartOf="@id/title2"
+                        app:layout_constraintTop_toBottomOf="@id/title2" />
+
+                    <TextView
+                        android:id="@+id/price2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="$849.00"
+                        android:textColor="#2D60FF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="@id/title2"
+                        app:layout_constraintTop_toBottomOf="@id/brand2" />
+
+                    <TextView
+                        android:id="@+id/desc_laptop"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_laptop"
+                        app:layout_constraintTop_toBottomOf="@+id/price2"
+                        app:layout_constraintStart_toStartOf="@+id/price2" />
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Stock: 150"
+                        android:textColor="#888888"
+                        android:textSize="12sp"
+                        app:layout_constraintBottom_toBottomOf="@id/price2"
+                        app:layout_constraintStart_toEndOf="@id/price2"
+                        app:layout_constraintTop_toTopOf="@id/price2" />
+
+                    <ImageButton
+                        android:id="@+id/edit_laptop"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@android:drawable/ic_menu_edit"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="#2D60FF" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_tv"
+                style="@style/ProductCardStyle">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/img3"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/tv_300"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/title3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:text="TV"
+                        android:textColor="#333333"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toEndOf="@id/img3"
+                        app:layout_constraintTop_toTopOf="@id/img3" />
+
+                    <TextView
+                        android:id="@+id/brand3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="LG"
+                        android:textColor="#888888"
+                        android:textSize="14sp"
+                        app:layout_constraintStart_toStartOf="@id/title3"
+                        app:layout_constraintTop_toBottomOf="@id/title3" />
+
+                    <TextView
+                        android:id="@+id/price3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="$599.00"
+                        android:textColor="#2D60FF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="@id/title3"
+                        app:layout_constraintTop_toBottomOf="@id/brand3" />
+
+                    <TextView
+                        android:id="@+id/desc_tv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_tv"
+                        app:layout_constraintTop_toBottomOf="@+id/price3"
+                        app:layout_constraintStart_toStartOf="@+id/price3" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Stock: 100"
+                        android:textColor="#888888"
+                        android:textSize="12sp"
+                        app:layout_constraintBottom_toBottomOf="@id/price3"
+                        app:layout_constraintStart_toEndOf="@id/price3"
+                        app:layout_constraintTop_toTopOf="@id/price3" />
+
+                    <ImageButton
+                        android:id="@+id/edit_tv"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@android:drawable/ic_menu_edit"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="#2D60FF" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_robot"
+                style="@style/ProductCardStyle">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/img4"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/robot_300"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/title4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:text="Robot Vacuum"
+                        android:textColor="#333333"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toEndOf="@id/img4"
+                        app:layout_constraintTop_toTopOf="@id/img4" />
+
+                    <TextView
+                        android:id="@+id/brand4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="iRobot"
+                        android:textColor="#888888"
+                        android:textSize="14sp"
+                        app:layout_constraintStart_toStartOf="@id/title4"
+                        app:layout_constraintTop_toBottomOf="@id/title4" />
+
+                    <TextView
+                        android:id="@+id/price4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="$229.00"
+                        android:textColor="#2D60FF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="@id/title4"
+                        app:layout_constraintTop_toBottomOf="@id/brand4" />
+
+                    <TextView
+                        android:id="@+id/desc_robot"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_robot"
+                        app:layout_constraintTop_toBottomOf="@+id/price4"
+                        app:layout_constraintStart_toStartOf="@+id/price4" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Stock: 75"
+                        android:textColor="#888888"
+                        android:textSize="12sp"
+                        app:layout_constraintBottom_toBottomOf="@id/price4"
+                        app:layout_constraintStart_toEndOf="@id/price4"
+                        app:layout_constraintTop_toTopOf="@id/price4" />
+
+                    <ImageButton
+                        android:id="@+id/edit_robot"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@android:drawable/ic_menu_edit"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="#2D60FF" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_dishwasher"
+                style="@style/ProductCardStyle">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/img5"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/dishwasher_300"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/title5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:text="Dishwasher"
+                        android:textColor="#333333"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toEndOf="@id/img5"
+                        app:layout_constraintTop_toTopOf="@id/img5" />
+
+                    <TextView
+                        android:id="@+id/brand5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bosch"
+                        android:textColor="#888888"
+                        android:textSize="14sp"
+                        app:layout_constraintStart_toStartOf="@id/title5"
+                        app:layout_constraintTop_toBottomOf="@id/title5" />
+
+                    <TextView
+                        android:id="@+id/price5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="$459.00"
+                        android:textColor="#2D60FF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="@id/title5"
+                        app:layout_constraintTop_toBottomOf="@id/brand5" />
+
+                    <TextView
+                        android:id="@+id/desc_dishwasher"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_dishwasher"
+                        app:layout_constraintTop_toBottomOf="@+id/price5"
+                        app:layout_constraintStart_toStartOf="@+id/price5" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Stock: 80"
+                        android:textColor="#888888"
+                        android:textSize="12sp"
+                        app:layout_constraintBottom_toBottomOf="@id/price5"
+                        app:layout_constraintStart_toEndOf="@id/price5"
+                        app:layout_constraintTop_toTopOf="@id/price5" />
+
+                    <ImageButton
+                        android:id="@+id/edit_dishwasher"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@android:drawable/ic_menu_edit"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="#2D60FF" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_tablet"
+                style="@style/ProductCardStyle">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/img6"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/tablet_300"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/title6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:text="Tablet"
+                        android:textColor="#333333"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toEndOf="@id/img6"
+                        app:layout_constraintTop_toTopOf="@id/img6" />
+
+                    <TextView
+                        android:id="@+id/brand6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Apple"
+                        android:textColor="#888888"
+                        android:textSize="14sp"
+                        app:layout_constraintStart_toStartOf="@id/title6"
+                        app:layout_constraintTop_toBottomOf="@id/title6" />
+
+                    <TextView
+                        android:id="@+id/price6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="$329.00"
+                        android:textColor="#2D60FF"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="@id/title6"
+                        app:layout_constraintTop_toBottomOf="@id/brand6" />
+
+                    <TextView
+                        android:id="@+id/desc_tablet"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_tablet"
+                        app:layout_constraintTop_toBottomOf="@+id/price6"
+                        app:layout_constraintStart_toStartOf="@+id/price6" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Stock: 150"
+                        android:textColor="#888888"
+                        android:textSize="12sp"
+                        app:layout_constraintBottom_toBottomOf="@id/price6"
+                        app:layout_constraintStart_toEndOf="@id/price6"
+                        app:layout_constraintTop_toTopOf="@id/price6" />
+
+                    <ImageButton
+                        android:id="@+id/edit_tablet"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@android:drawable/ic_menu_edit"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="#2D60FF" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_smartwatch"
+                style="@style/ProductCardStyle">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+                    <ImageView
+                        android:id="@+id/img7"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/smartwatch_300"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"/>
+                    <TextView
+                        android:id="@+id/title7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Smart Watch"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginStart="16dp"
+                        app:layout_constraintStart_toEndOf="@id/img7"
+                        app:layout_constraintTop_toTopOf="@id/img7"/>
+                    <TextView
+                        android:id="@+id/brand7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Garmin"
+                        android:textSize="14sp"
+                        android:textColor="#888888"
+                        app:layout_constraintStart_toStartOf="@id/title7"
+                        app:layout_constraintTop_toBottomOf="@id/title7"/>
+                    <TextView
+                        android:id="@+id/price7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$129.00"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2D60FF"
+                        android:layout_marginTop="8dp"
+                        app:layout_constraintStart_toStartOf="@id/title7"
+                        app:layout_constraintTop_toBottomOf="@id/brand7"/>
+
+                    <TextView
+                        android:id="@+id/desc_smartwatch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_smartwatch"
+                        app:layout_constraintTop_toBottomOf="@+id/price7"
+                        app:layout_constraintStart_toStartOf="@+id/price7" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Stock: 220"
+                        android:textSize="12sp"
+                        android:textColor="#888888"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintStart_toEndOf="@id/price7"
+                        app:layout_constraintBottom_toBottomOf="@id/price7"
+                        app:layout_constraintTop_toTopOf="@id/price7"/>
+
+                    <ImageButton
+                        android:id="@+id/edit_smartwatch"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@android:drawable/ic_menu_edit"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        app:tint="#2D60FF"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_headphones"
+                style="@style/ProductCardStyle">
+                <androidx.constraintlayout.widget.ConstraintLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+                    <ImageView
+                        android:id="@+id/img8"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/headphones_300"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"/>
+                    <TextView
+                        android:id="@+id/title8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Headphones"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginStart="16dp"
+                        app:layout_constraintStart_toEndOf="@id/img8"
+                        app:layout_constraintTop_toTopOf="@id/img8"/>
+                    <TextView
+                        android:id="@+id/brand8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sony"
+                        android:textSize="14sp"
+                        android:textColor="#888888"
+                        app:layout_constraintStart_toStartOf="@id/title8"
+                        app:layout_constraintTop_toBottomOf="@id/title8"/>
+                    <TextView
+                        android:id="@+id/price8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$59.00"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2D60FF"
+                        android:layout_marginTop="8dp"
+                        app:layout_constraintStart_toStartOf="@id/title8"
+                        app:layout_constraintTop_toBottomOf="@id/brand8"/>
+
+                    <TextView
+                        android:id="@+id/desc_headphones"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_headphones"
+                        app:layout_constraintTop_toBottomOf="@+id/price8"
+                        app:layout_constraintStart_toStartOf="@+id/price8" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Stock: 250"
+                        android:textSize="12sp"
+                        android:textColor="#888888"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintStart_toEndOf="@id/price8"
+                        app:layout_constraintBottom_toBottomOf="@id/price8"
+                        app:layout_constraintTop_toTopOf="@id/price8"/>
+
+                    <ImageButton
+                        android:id="@+id/edit_headphones"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@android:drawable/ic_menu_edit"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        app:tint="#2D60FF"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_speaker"
+                style="@style/ProductCardStyle">
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/img_speaker"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/speaker_300"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"/>
+
+                    <TextView
+                        android:id="@+id/title9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Speaker"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginStart="16dp"
+                        app:layout_constraintStart_toEndOf="@id/img_speaker"
+                        app:layout_constraintTop_toTopOf="@id/img_speaker"/>
+
+                    <TextView
+                        android:id="@+id/brand9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="JBL"
+                        android:textSize="14sp"
+                        android:textColor="#888888"
+                        app:layout_constraintStart_toStartOf="@id/title9"
+                        app:layout_constraintTop_toBottomOf="@id/title9"/>
+
+                    <TextView
+                        android:id="@+id/price9"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$89.00"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2D60FF"
+                        android:layout_marginTop="8dp"
+                        app:layout_constraintStart_toStartOf="@id/title9"
+                        app:layout_constraintTop_toBottomOf="@id/brand9"/>
+
+                    <TextView
+                        android:id="@+id/desc_speaker"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_speaker"
+                        app:layout_constraintTop_toBottomOf="@+id/price9"
+                        app:layout_constraintStart_toStartOf="@+id/price9" />
+
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Stock: 180"
+                        android:textSize="12sp"
+                        android:textColor="#888888"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintStart_toEndOf="@id/price9"
+                        app:layout_constraintBottom_toBottomOf="@id/price9"
+                        app:layout_constraintTop_toTopOf="@id/price9"/>
+
+                    <ImageButton
+                        android:id="@+id/edit_speaker"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@android:drawable/ic_menu_edit"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        app:tint="#2D60FF"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_camera"
+                style="@style/ProductCardStyle">
+                <androidx.constraintlayout.widget.ConstraintLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+                    <ImageView
+                        android:id="@+id/img10"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/camera_300"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"/>
+                    <TextView
+                        android:id="@+id/title10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Camera"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#333333"
+                        android:layout_marginStart="16dp"
+                        app:layout_constraintStart_toEndOf="@id/img10"
+                        app:layout_constraintTop_toTopOf="@id/img10"/>
+                    <TextView
+                        android:id="@+id/brand10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Canon"
+                        android:textSize="14sp"
+                        android:textColor="#888888"
+                        app:layout_constraintStart_toStartOf="@id/title10"
+                        app:layout_constraintTop_toBottomOf="@id/title10"/>
+                    <TextView
+                        android:id="@+id/price10"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="$49.00"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#2D60FF"
+                        android:layout_marginTop="8dp"
+                        app:layout_constraintStart_toStartOf="@id/title10"
+                        app:layout_constraintTop_toBottomOf="@id/brand10"/>
+
+                    <TextView
+                        android:id="@+id/desc_camera"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        android:text="@string/desc_camera"
+                        app:layout_constraintTop_toBottomOf="@+id/price10"
+                        app:layout_constraintStart_toStartOf="@+id/price10" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Stock: 120"
+                        android:textSize="12sp"
+                        android:textColor="#888888"
+                        android:layout_marginStart="8dp"
+                        app:layout_constraintStart_toEndOf="@id/price10"
+                        app:layout_constraintBottom_toBottomOf="@id/price10"
+                        app:layout_constraintTop_toTopOf="@id/price10"/>
+
+                    <ImageButton
+                        android:id="@+id/edit_camera"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@android:drawable/ic_menu_edit"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        app:tint="#2D60FF"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:elevation="10dp">
+
+        <LinearLayout
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:foreground="?attr/selectableItemBackground">
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_view"
+                app:tint="#666666"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home"
+                android:textSize="10sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navAdd"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:foreground="?attr/selectableItemBackground">
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@android:drawable/ic_input_add"
+                app:tint="#2D60FF"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add"
+                android:textColor="#2D60FF"
+                android:textStyle="bold"
+                android:textSize="10sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navAccount"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:foreground="?attr/selectableItemBackground">
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_myplaces"
+                app:tint="#666666"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Account"
+                android:textSize="10sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="20dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@android:drawable/ic_dialog_info"
+            app:tint="#AAAAAA"
+            android:layout_marginEnd="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Developed by: XYZ Electronics Co. - ZhaoYaLan"
+            android:textSize="11sp"
+            android:textColor="#999999"
+            android:textStyle="italic" />
+    </LinearLayout>
+</LinearLayout>
